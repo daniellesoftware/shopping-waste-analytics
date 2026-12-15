@@ -11,22 +11,9 @@ What this script does
 • Flags problem areas: Lists which stores or sectors had the most sorting errors so managers know where to focus environmental training.
 • Data integrity check: Generates a SHA-256 hash at the end of the exported .txt report so you can verify that the numbers haven't been altered after generation.
 
-Files
 
 • analisador_residuos.py — Main Python script (uses only native libraries: csv, collections, hashlib, and datetime).
 • pesagem_residuos.csv — Sample dataset simulating food court and store waste logs.
-
-How to run it
-
-Make sure you have Python 3 installed, then run:
-bash
-git clone https://github.com/daniellesoftware/shopping-waste-analytics.git
-cd shopping-waste-analytics
-python analisador_residuos.py
-Use o código com cuidado.
-The summary will print in your terminal and save automatically as relatorio_sustentabilidade.txt.
-
-Next steps
 
 I'm starting my Bachelor's in Information Systems (BSI) at IFSP in 2027, and I plan to keep expanding this idea—especially exploring basic AI/computer vision to help classify waste automatically and improving how sensor data is protected.
 Built by Danielle Costa (GitHub)
