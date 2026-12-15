@@ -1,0 +1,9 @@
+data,setor,tipo_residuo,peso_kg,segregacao_correta,custo_destinacao_r$
+2026-11-01,Praca de Alimentacao - Burger King,Organico,45.5,Sim,18.20
+2026-11-01,Praca de Alimentacao - Burger King,Reciclavel,12.0,Nao,9.60
+2026-11-02,Praca de Alimentacao - Pizza Express,Organico,38.0,Sim,15.20
+2026-11-02,Praca de Alimentacao - Pizza Express,Rejeito,22.4,Nao,17.92
+2026-11-03,Lojas - Vestuario Sul,Reciclavel,19.5,Sim,5.85
+2026-11-04,Praca de Alimentacao - Sucos Naturais,Organico,29.0,Sim,11.60
+2026-11-05,Praca de Alimentacao - Burger King,Rejeito,31.0,Nao,24.80
+2026-11-06,Administrativo e Corredores,Reciclavel,15.2,Sim,4.56
